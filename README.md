@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Marcelo Bezerra</h1>
-<h3 align="center">Backend Developer | Python & FastAPI | Java & Spring Boot | AI Agents • RPA • APIs • Integrations</h3>
+<h3 align="center">Backend Developer | Python • FastAPI | Java • Spring Boot | AI Agents • RPA • APIs • Integrations</h3>
 
 <p align="center">
   Backend developer building AI Agents, RPA, REST APIs and system integrations.<br/>
