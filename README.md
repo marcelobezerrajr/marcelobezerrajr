@@ -45,7 +45,7 @@ Backend developer with hands-on experience building **REST APIs**, **system inte
 
 ## Featured Projects
 
-### 👤 [User Management System](https://github.com/marcelobezerrajr/sistema-gestao-de-usuarios)
+### 👤 [User Management System](https://github.com/marcelobezerrajr/user-management-system)
 Complete web application for managing users securely and efficiently, with access control and customized permissions. The system allows different access levels (Admin, User, and Read) that can register, edit, remove, and manage user permissions at different access levels, according to their permissions.
 
 `FastAPI` `Python` `React` `CSS` `PostgreSQL` `Docker` `Alembic` `Auth` `RBAC` `REST API`
@@ -53,7 +53,7 @@ Complete web application for managing users securely and efficiently, with acces
 ---
 
 
-### 🏥 [Medical Reports](https://github.com/marcelobezerrajr/laudos-medicos)
+### 🏥 [Medical Reports](https://github.com/marcelobezerrajr/medical-reports-backend)
 Backend developed for managing medical reports, optimizing workflow between doctors and patients. The project integrates CRUD functionalities for users, doctors, patients, exams, and reports. The system also offers support for uploading and managing images related to exams and reports, making it ideal for clinics seeking an efficient and modern solution to monitor their internal processes.
 
 `FastAPI` `Python` `PostgreSQL` `Docker` `REST API`
