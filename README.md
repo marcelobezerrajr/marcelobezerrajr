@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Marcelo Bezerra - Backend Developer: Python, FastAPI, Java, Spring Boot, AI Agents, RPA, APIs, Integrations" />
+  <img src="./header_v1.svg" width="100%" alt="Marcelo Bezerra - Backend Developer: Python, FastAPI, Java, Spring Boot, AI Agents, RPA, APIs, Integrations" />
 </p>
 
 ## About Me
