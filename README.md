@@ -1,34 +1,6 @@
-<h1 align="center">Hi, I'm Marcelo Bezerra</h1>
-<h3 align="center">Backend Developer | Python • FastAPI | Java • Spring Boot | AI Agents • RPA • APIs • Integrations</h3>
-
 <p align="center">
-  Backend developer building AI Agents, RPA, REST APIs and system integrations.<br/>
-  Focused on code quality, performance and solutions that reduce real operational overhead.
+  <img src="./header.svg" width="100%" alt="Marcelo Bezerra - Backend Developer: Python, FastAPI, Java, Spring Boot, AI Agents, RPA, APIs, Integrations" />
 </p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="50" title="Python" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="50" title="FastAPI" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="50" title="Java" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="50" title="Spring Boot" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="50" title="PostgreSQL" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="50" title="SQL Server" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="50" title="Linux" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="50" title="Docker" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="50" title="Git" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubactions/githubactions-original.svg" height="50" title="GitHub Actions" />
-</p>
-
----
 
 ## About Me
 
@@ -40,8 +12,6 @@ Backend developer with hands-on experience building **REST APIs**, **system inte
 - CI/CD pipelines via **GitHub Actions**
 - Using **AI-assisted development workflows** with tools such as **Claude** and **Claude Code**
 - Working with **background jobs**, **webhooks** and **event-driven systems**
-
----
 
 ## Featured Projects
 
@@ -64,8 +34,6 @@ Backend developed for managing medical reports, optimizing workflow between doct
 RESTful API, developed in Java with Spring Boot,  based on a project by Professor Nélio Alves from DevSuperior. The project's goal is to manage a list of games, allowing users to view, organize, and customize their favorite titles.
 
 `Spring Boot` `Java` `PostgreSQL` `Docker` `Lombok` `REST API`
-
----
 
 ## Tech Stack
 
@@ -99,8 +67,6 @@ RESTful API, developed in Java with Spring Boot,  based on a project by Professo
     <td><code>Power BI</code> &nbsp; <code>Postman</code> &nbsp; <code>Webhooks</code> &nbsp; <code>Background Jobs</code></td>
   </tr>
 </table>
-
----
 
 ## Connect with Me
 
