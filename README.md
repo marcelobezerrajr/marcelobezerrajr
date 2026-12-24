@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Marcelo Bezerra</h1>
-<h3 align="center">Backend Developer | Python • Java | AI Agents • RPA • APIs • Integrations • Automation</h3>
+<h3 align="center">Backend Developer | Python & FastAPI | Java & Spring Boot | AI Agents • RPA • APIs • Integrations</h3>
 
 <p align="center">
   Backend developer building AI Agents, RPA, REST APIs and system integrations.<br/>
@@ -34,9 +34,9 @@
 
 Backend developer with hands-on experience building **REST APIs**, **system integrations**, **AI agents** and **workflow automation**. I care about clean architecture, operational impact and code that's easy to maintain.
 
-- Building AI agents with **Agno** and **LangChain**
+- Building AI agents with **Agno**, **LangChain** and **RAG**
 - Automating complex business workflows using **Pipefy** and **BotCity**
-- Proficiency with **Linux** and container deployments with **Docker**
+- Working with **Linux** and container deployments with **Docker**
 - CI/CD pipelines via **GitHub Actions**
 - Using **AI-assisted development workflows** with tools such as **Claude** and **Claude Code**
 - Working with **background jobs**, **webhooks** and **event-driven systems**
@@ -46,7 +46,7 @@ Backend developer with hands-on experience building **REST APIs**, **system inte
 ## Featured Projects
 
 ### 👤 [User Management System](https://github.com/marcelobezerrajr/user-management-system)
-Complete web application for managing users securely and efficiently, with access control and customized permissions. The system allows different access levels (Admin, User, and Read) that can register, edit, remove, and manage user permissions at different access levels, according to their permissions.
+Complete web application for managing users securely and efficiently. Role-based access (Admin, User and Read) controls who can register, edit, remove and manage permissions.
 
 `FastAPI` `Python` `React` `CSS` `PostgreSQL` `Docker` `Alembic` `Auth` `RBAC` `REST API`
 
@@ -95,8 +95,8 @@ RESTful API, developed in Java with Spring Boot,  based on a project by Professo
     <td><code>Claude</code> &nbsp; <code>Claude Code</code></td>
   </tr>
   <tr>
-    <td><b>Observability & Tooling</b></td>
-    <td><code>Power BI</code> &nbsp; <code>Postman</code> &nbsp; <code>Webhoos</code> &nbsp; <code>Background Jobs</code></td>
+    <td><b>Tools & Integrations</b></td>
+    <td><code>Power BI</code> &nbsp; <code>Postman</code> &nbsp; <code>Webhooks</code> &nbsp; <code>Background Jobs</code></td>
   </tr>
 </table>
 
@@ -110,8 +110,5 @@ RESTful API, developed in Java with Spring Boot,  based on a project by Professo
   </a>
   <a href="mailto:marcelojuniorbzerra12@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" />
-  </a>
-  <a href="https://github.com/marcelobezerrajr" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" />
   </a>
 </p>
